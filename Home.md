@@ -39,5 +39,6 @@ int getIndexOfRadioButtonInRadioGroupFor(final int radioButtonId);
 ```
 In dieser Funktion sollen Sie die Position des RadioButtons mit der Id `radioButtonId` innerhalb der RadioGroup zurückliefern.
 Nutzen Sie folgendes Beispiel:        
-`View radioButton = radioGroup.findViewById(radioButtonId);`
-`int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);`
+```View radioButton = radioGroup.findViewById(radioButtonId);
+int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
+```

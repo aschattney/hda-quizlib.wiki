@@ -7,7 +7,9 @@ void renderPossibleAnswer(int index, String possibleAnswerText);
 Der erste Parameter `index` gibt an, welcher `RadioButton` innerhalb der `RadioGroup` aktualisiert werden soll.
 Wenn der index also == 0 ist, dann soll der Text `possibleAnswerText` für den ersten RadioButton gesetzt werden.
 Nutzen Sie folgende Funktion der Klasse `RadioGroup`:
+
 `View getChildAt(int index)`
+
 Beispiel:
 RadioButton radioButton = (RadioButton) answersRadioGroup.getChildAt(index);
 

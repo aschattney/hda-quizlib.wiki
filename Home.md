@@ -11,6 +11,7 @@ Nutzen Sie folgende Funktion der Klasse `RadioGroup`:
 `View getChildAt(int index)`
 
 Beispiel:
+
 RadioButton radioButton = (RadioButton) answersRadioGroup.getChildAt(index);
 
 ```java

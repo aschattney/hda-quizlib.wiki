@@ -1,1 +1,1 @@
-&copy 2016 Andreas Schattney
+&copy; 2016 Andreas Schattney

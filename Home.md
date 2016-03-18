@@ -12,7 +12,7 @@ Nutzen Sie folgende Funktion der Klasse `RadioGroup`:
 
 Beispiel:
 
-`RadioButton radioButton = (RadioButton) answersRadioGroup.getChildAt(index);`
+`RadioButton radioButton = (RadioButton) radioGroup.getChildAt(index);`
 
 ```java
 void clearCheckedRadioButton();

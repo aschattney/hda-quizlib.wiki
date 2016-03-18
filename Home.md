@@ -1,4 +1,4 @@
-## Zu implementierende Methoden
+### Zu implementierende Methoden
 
 ```java
 void renderPossibleAnswer(int index, String possibleAnswerText);
@@ -45,7 +45,10 @@ View radioButton = radioGroup.findViewById(radioButtonId);
 int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
 ```
 
-BeispielActivity:
+### BeispielActivity
+
+Nutzen Sie die Methode `quiz.submitAnswer()` um die aktuell markierte Antwortmöglichkeit als Antwort für die Frage zu setzen.
+
 
 ```java
 public class MainActivity extends QuizActivity {

@@ -38,6 +38,7 @@ Diese Methode wird aufgerufen, wenn die letzte Frage des Quiz beantwortet wurde.
 int getIndexOfRadioButtonInRadioGroupFor(final int radioButtonId);
 ```
 In dieser Funktion sollen Sie die Position des RadioButtons mit der Id `radioButtonId` innerhalb der RadioGroup zurückliefern.
+
 Nutzen Sie folgendes Beispiel:        
 ```java
 View radioButton = radioGroup.findViewById(radioButtonId);

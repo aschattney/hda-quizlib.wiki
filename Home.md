@@ -1,5 +1,3 @@
-## Allgemein
-
 ## Zu implementierende Methoden
 
 ```java
@@ -23,15 +21,15 @@ In dieser Methode soll der Text der TextView mit der neuen Frage (questionText) 
 ```java
 void renderActionBarSubtitle(String text);
 ```
-In dieser Methode soll der Untertitel der ActionBar aktualisiert werden. Nutzen Sie die Methode `getSupportActionBar()`.
+In dieser Methode soll der Untertitel der ActionBar aktualisiert werden. Nutzen Sie die Methode `getSupportActionBar()` um auf die ActionBar zuzugreifen.
 ```java
 void checkPossibleAnswer(final int radioButtonId);
 ```
 Über diese Methode soll der RadioButton mit der Id `radioButtonId` markiert werden.
 ```java
 void setAnswerButtonEnabledOrDisabled(boolean enabled);
-In dieser Methode soll der Button aktiviert oder deaktiviert werden.
 ```
+In dieser Methode soll der Button aktiviert oder deaktiviert werden.
 ```java
 void onQuizEnd(final int correctAnswers, final int wrongAnswers);
 ```

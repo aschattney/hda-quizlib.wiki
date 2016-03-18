@@ -49,7 +49,7 @@ View radioButton = radioGroup.findViewById(radioButtonId);
 int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
 ```
 
-### BeispielActivity
+### Beispiel Activity
 
 Nutzen Sie die Methode `quiz.submitAnswer()` um die aktuell markierte Antwortmöglichkeit als Antwort für die Frage zu setzen.
 

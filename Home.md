@@ -44,3 +44,70 @@ Nutzen Sie folgendes Beispiel:
 View radioButton = radioGroup.findViewById(radioButtonId);
 int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
 ```
+
+BeispielActivity:
+
+```java
+public class MainActivity extends QuizActivity {
+
+    /*
+     * Hier Felder anlegen für die Views aus dem Layout
+     */
+    private RadioGroup radioGroup;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        //Hier die erzeugten Views referenzieren über "findViewById(...) und gegebenenfalls Listener setzen"
+        radioGroup = (RadioGroup) findViewById(R.id.radioGroup);
+        radioGroup.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(RadioGroup group, int checkedId) {
+                quiz.setCheckedRadioButtonId(checkedId);
+            }
+        });    
+    }
+
+    @Override
+    public void renderPossibleAnswer(int index, String text) {
+
+    }
+
+    @Override
+    public void clearCheckedRadioButton() {
+
+    }
+
+    @Override
+    public void renderQuestion(String text) {
+
+    }
+
+    @Override
+    public void renderActionBarSubtitle(String text) {
+
+    }
+
+    @Override
+    public void checkPossibleAnswer(int radioButtonId) {
+
+    }
+
+    @Override
+    public void setAnswerButtonEnabledOrDisabled(boolean enabled) {
+
+    }
+
+    @Override
+    public void onQuizEnd(final int correctAnswers, final int wrongAnswers) {
+
+    }
+
+    @Override
+    public int getIndexOfRadioButtonInRadioGroupFor(final int radioButtonId) {
+        View radioButton = radioGroup.findViewById(radioButtonId);
+        int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
+        return positionOfRadioButtonInRadioGroup;
+    }
+```

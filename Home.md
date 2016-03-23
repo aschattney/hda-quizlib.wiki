@@ -48,10 +48,15 @@ Nutzen Sie folgendes Beispiel:
 View radioButton = radioGroup.findViewById(radioButtonId);
 int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
 ```
+### Weitere Methoden
+Nutzen Sie den Methodenaufruf
+```java
+quiz.submitAnswer()
+```
+um die aktuelle Frage zu beantworten.
+
 
 ### Beispiel Activity
-
-Nutzen Sie die Methode `quiz.submitAnswer()` um die aktuell markierte Antwortmöglichkeit als Antwort für die Frage zu setzen.
 
 
 ```java

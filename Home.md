@@ -31,9 +31,13 @@ void checkPossibleAnswer(final int radioButtonId);
 ```
 Über diese Methode soll der RadioButton mit der Id `radioButtonId` markiert werden.
 ```java
-void setAnswerButtonEnabledOrDisabled(boolean enabled);
+void setAnswerButtonEnabled();
 ```
-In dieser Methode soll der Button aktiviert oder deaktiviert werden.
+In dieser Methode soll der Button aktiviert werden.
+```java
+void setAnswerButtonDisabled();
+```
+In dieser Methode soll der Button deaktiviert werden.
 ```java
 void onQuizEnd(final int correctAnswers, final int wrongAnswers);
 ```

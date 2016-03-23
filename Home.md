@@ -1,11 +1,11 @@
 ### Zu implementierende Methoden
 
 ```java
-void renderPossibleAnswer(int index, String possibleAnswerText);
+void renderPossibleAnswer(int position, String possibleAnswerText);
 ```
 Über diese Methode sollen Sie den Text eines RadioButtons aktualisieren.
-Der erste Parameter `index` gibt an, welcher `RadioButton` innerhalb der `RadioGroup` aktualisiert werden soll.
-Wenn der index also == 0 ist, dann soll der Text `possibleAnswerText` für den ersten RadioButton gesetzt werden.
+Der erste Parameter `position` gibt an, welcher `RadioButton` innerhalb der `RadioGroup` aktualisiert werden soll.
+Wenn also position == 0 ist, dann soll der Text `possibleAnswerText` für den ersten RadioButton gesetzt werden.
 Nutzen Sie folgende Funktion der Klasse `RadioGroup`:
 
 `View getChildAt(int index)`
@@ -23,7 +23,7 @@ void renderQuestion(String questionText);
 ```
 In dieser Methode soll der Text der TextView mit der neuen Frage (questionText) aktualisiert werden.
 ```java
-void renderActionBarSubtitle(String text);
+void renderActionBarSubtitle(String subtitleText);
 ```
 In dieser Methode soll der Untertitel der ActionBar aktualisiert werden. Nutzen Sie die Methode `getSupportActionBar()` um auf die ActionBar zuzugreifen.
 ```java
@@ -39,11 +39,11 @@ void setAnswerButtonDisabled();
 ```
 In dieser Methode soll der Button deaktiviert werden.
 ```java
-void onQuizEnd(final int correctAnswers, final int wrongAnswers);
+void onQuizEnd(int correctAnswers, int wrongAnswers);
 ```
 Diese Methode wird aufgerufen, wenn die letzte Frage des Quiz beantwortet wurde.
 ```java
-int getIndexOfRadioButtonInRadioGroupFor(final int radioButtonId);
+int getIndexOfRadioButtonInRadioGroupFor(int radioButtonId);
 ```
 In dieser Funktion sollen Sie die Position des RadioButtons mit der Id `radioButtonId` innerhalb der RadioGroup zurückliefern.
 
@@ -86,7 +86,7 @@ public class MainActivity extends QuizActivity {
     }
 
     @Override
-    public void renderPossibleAnswer(int index, String text) {
+    public void renderPossibleAnswer(int index, String possibleAnswerText) {
 
     }
 
@@ -96,12 +96,12 @@ public class MainActivity extends QuizActivity {
     }
 
     @Override
-    public void renderQuestion(String text) {
+    public void renderQuestion(String questionText) {
 
     }
 
     @Override
-    public void renderActionBarSubtitle(String text) {
+    public void renderActionBarSubtitle(String subtitleText) {
 
     }
 
@@ -111,10 +111,14 @@ public class MainActivity extends QuizActivity {
     }
 
     @Override
-    public void setAnswerButtonEnabledOrDisabled(boolean enabled) {
+    public void setAnswerButtonEnabled() {
 
     }
 
+    @Override
+    public void setAnswerButtonDisabled() {
+
+    }
     @Override
     public void onQuizEnd(final int correctAnswers, final int wrongAnswers) {
 

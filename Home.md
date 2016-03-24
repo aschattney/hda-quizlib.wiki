@@ -121,6 +121,7 @@ public class MainActivity extends QuizActivity {
     public void setAnswerButtonDisabled() {
 
     }
+
     @Override
     public void onQuizEnd(final int correctAnswers, final int wrongAnswers) {
 

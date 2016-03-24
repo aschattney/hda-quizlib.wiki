@@ -52,16 +52,18 @@ Nutzen Sie folgendes Beispiel:
 View radioButton = radioGroup.findViewById(radioButtonId);
 int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
 ```
-### Weitere Methoden
-Nutzen Sie den Methodenaufruf
+### Interface Quiz
+
+Zugriff auf das Quiz in der MainActivity:
 ```java
-quiz.submitAnswer()
+getQuiz()
 ```
-um die aktuelle Frage zu beantworten.
+Methode | Beschreibung
+------- | ------------
+`getQuiz().submitAnswer()` | Nutzen Sie diese Methode um die aktuelle Frage zu beantworten
+`getQuiz().setCheckedRadioButtonId(int radioButtonId)` | Nutzen Sie diese Methode um in der Applikationslogik den aktuell markierten `RadioButton` zu setzen
 
-
-### Beispiel Activity
-
+### Beispiel MainActivity
 
 ```java
 public class MainActivity extends QuizActivity {
@@ -80,7 +82,7 @@ public class MainActivity extends QuizActivity {
         radioGroup.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(RadioGroup group, int checkedId) {
-                quiz.setCheckedRadioButtonId(checkedId);
+                getQuiz().setCheckedRadioButtonId(checkedId);
             }
         });    
     }

@@ -61,7 +61,7 @@ getQuiz()
 Methode | Beschreibung
 ------- | ------------
 `getQuiz().submitAnswer()` | Nutzen Sie diese Methode um die aktuelle Frage zu beantworten
-`getQuiz().setCheckedRadioButtonId(int radioButtonId)` | Nutzen Sie diese Methode um in der Applikationslogik den aktuell markierten `RadioButton` zu setzen
+`getQuiz().setCheckedRadioButtonId(int radioButtonId)` | Nutzen Sie diese Methode um in der Applikationslogik den aktuell markierten `RadioButton` zu setzen. Dieser Aufruf ist bereits im folgenden Beispiel bereits enthalten.
 
 ### Beispiel MainActivity
 

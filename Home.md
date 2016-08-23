@@ -16,6 +16,8 @@ public class MainActivity extends QuizActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
         //Hier die erzeugten Views referenzieren über "findViewById(...) und gegebenenfalls Listener setzen"
         radioGroup = (RadioGroup) findViewById(R.id.radioGroup);
         radioGroup.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
@@ -72,4 +74,5 @@ public class MainActivity extends QuizActivity {
         int positionOfRadioButtonInRadioGroup = radioGroup.indexOfChild(radioButton);
         return positionOfRadioButtonInRadioGroup;
     }
+}
 ```

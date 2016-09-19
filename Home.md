@@ -49,11 +49,6 @@ public class MainActivity extends QuizActivity {
     }
 
     @Override
-    public void checkPossibleAnswer(int radioButtonId) {
-
-    }
-
-    @Override
     public void setAnswerButtonEnabled() {
 
     }
